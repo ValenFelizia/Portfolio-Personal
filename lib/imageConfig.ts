@@ -1,6 +1,7 @@
 /**
  * Dimensiones de referencia para assets en /public.
- * Al agregar previews o fotos nuevas, correr: npm run optimize-images
+ * Previews de proyectos: npm run capture-previews (desde liveUrl).
+ * Al agregar fotos nuevas, correr: npm run optimize-images
  */
 export const imageConfig = {
   profile: {
